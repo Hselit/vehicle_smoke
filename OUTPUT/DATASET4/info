@@ -1,0 +1,7 @@
+Data set contains 3000 images inclusing day and night.
+Augmentation: With blur (15x15), flip(H), 15 rot, -15rot
+
+Image size: 224x224
+Total 3000 images
+	---- WithoutPollution: 	1775 
+	---- WithPollution: 	1225

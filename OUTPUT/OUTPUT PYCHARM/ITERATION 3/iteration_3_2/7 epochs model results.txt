@@ -1,0 +1,1628 @@
+C:\Users\Admin\PycharmProjects\Vehicle_Smoke\venv\Scripts\python.exe C:\Users\Admin\PycharmProjects\Vehicle_Smoke\train.py 
+2023-12-12 12:06:37.455787: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\Admin\PycharmProjects\Vehicle_Smoke\venv\lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+ITERATION 3 SECOND LOOP:
+
+Training InceptionV3...
+Found 627 images belonging to 2 classes.
+WARNING:tensorflow:From C:\Users\Admin\PycharmProjects\Vehicle_Smoke\venv\lib\site-packages\keras\src\backend.py:1398: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+2023-12-12 12:06:44.436195: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From C:\Users\Admin\PycharmProjects\Vehicle_Smoke\venv\lib\site-packages\keras\src\layers\normalization\batch_normalization.py:979: The name tf.nn.fused_batch_norm is deprecated. Please use tf.compat.v1.nn.fused_batch_norm instead.
+
+WARNING:tensorflow:From C:\Users\Admin\PycharmProjects\Vehicle_Smoke\venv\lib\site-packages\keras\src\optimizers\__init__.py:309: The name tf.train.Optimizer is deprecated. Please use tf.compat.v1.train.Optimizer instead.
+
+Found 627 images belonging to 2 classes.
+C:\Users\Admin\PycharmProjects\Vehicle_Smoke\train.py:106: UserWarning: `Model.fit_generator` is deprecated and will be removed in a future version. Please use `Model.fit`, which supports generators.
+  r = model_iteration1.fit_generator(train_set,
+Found 69 images belonging to 2 classes.
+Epoch 1/5
+WARNING:tensorflow:From C:\Users\Admin\PycharmProjects\Vehicle_Smoke\venv\lib\site-packages\keras\src\utils\tf_utils.py:492: The name tf.ragged.RaggedTensorValue is deprecated. Please use tf.compat.v1.ragged.RaggedTensorValue instead.
+
+WARNING:tensorflow:From C:\Users\Admin\PycharmProjects\Vehicle_Smoke\venv\lib\site-packages\keras\src\engine\base_layer_utils.py:384: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+20/20 [==============================] - 26s 860ms/step - loss: 0.6334 - accuracy: 0.9394 - val_loss: 0.2676 - val_accuracy: 0.9855
+Epoch 2/5
+20/20 [==============================] - 13s 655ms/step - loss: 0.1781 - accuracy: 0.9761 - val_loss: 0.4698 - val_accuracy: 0.9710
+Epoch 3/5
+20/20 [==============================] - 13s 645ms/step - loss: 0.1433 - accuracy: 0.9825 - val_loss: 0.5661 - val_accuracy: 0.9565
+Epoch 4/5
+20/20 [==============================] - 30s 2s/step - loss: 0.1451 - accuracy: 0.9872 - val_loss: 0.7216 - val_accuracy: 0.9420
+Epoch 5/5
+20/20 [==============================] - 86s 4s/step - loss: 0.1230 - accuracy: 0.9809 - val_loss: 0.6376 - val_accuracy: 0.9420
+Loss for InceptionV3 [0.6333554983139038, 0.17807753384113312, 0.14329279959201813, 0.14511583745479584, 0.12300336360931396]
+Validation Loss for InceptionV3 [0.26761671900749207, 0.46982982754707336, 0.5661043524742126, 0.7216248512268066, 0.6376209855079651]
+Accuracy for InceptionV3 [0.939393937587738, 0.9760765433311462, 0.9824561476707458, 0.9872408509254456, 0.980861246585846]
+Validation Accuracy for InceptionV3 [0.9855072498321533, 0.9710144996643066, 0.95652174949646, 0.9420289993286133, 0.9420289993286133]
+3/3 [==============================] - 8s 1s/step
+[[1.27221445e-11 1.00000000e+00]
+ [1.00000000e+00 3.04654364e-08]
+ [1.00000000e+00 4.10078727e-22]
+ [9.66017336e-18 1.00000000e+00]
+ [2.31004455e-19 1.00000000e+00]
+ [8.99732806e-12 1.00000000e+00]
+ [2.19461533e-08 1.00000000e+00]
+ [1.29449804e-12 1.00000000e+00]
+ [2.95640303e-22 1.00000000e+00]
+ [1.68697046e-22 1.00000000e+00]
+ [1.00000000e+00 7.18425708e-10]
+ [3.84179501e-15 1.00000000e+00]
+ [1.00000000e+00 1.41334912e-16]
+ [1.00000000e+00 3.78539123e-17]
+ [1.00000000e+00 1.56678820e-23]
+ [1.44159360e-08 1.00000000e+00]
+ [2.93864899e-22 1.00000000e+00]
+ [4.14944527e-13 1.00000000e+00]
+ [7.47965827e-17 1.00000000e+00]
+ [3.18813249e-15 1.00000000e+00]
+ [1.00000000e+00 0.00000000e+00]
+ [6.59539197e-08 9.99999881e-01]
+ [1.00000000e+00 1.37300698e-19]
+ [2.18077306e-13 1.00000000e+00]
+ [1.02928798e-12 1.00000000e+00]
+ [2.77504322e-11 1.00000000e+00]
+ [2.79653581e-15 1.00000000e+00]
+ [4.67536442e-26 1.00000000e+00]
+ [1.22253485e-10 1.00000000e+00]
+ [1.36017420e-09 1.00000000e+00]
+ [6.34687606e-20 1.00000000e+00]
+ [4.45163036e-16 1.00000000e+00]
+ [3.28177263e-10 1.00000000e+00]
+ [1.20614588e-10 1.00000000e+00]
+ [6.41404211e-16 1.00000000e+00]
+ [1.91194588e-10 1.00000000e+00]
+ [1.07380311e-06 9.99998927e-01]
+ [9.51156199e-01 4.88437489e-02]
+ [9.99996305e-01 3.71997839e-06]
+ [8.78064846e-15 1.00000000e+00]
+ [9.99997258e-01 2.77720324e-06]
+ [1.67772274e-22 1.00000000e+00]
+ [4.20932906e-07 9.99999523e-01]
+ [1.75259947e-15 1.00000000e+00]
+ [4.54896108e-18 1.00000000e+00]
+ [1.14293210e-18 1.00000000e+00]
+ [4.93728614e-10 1.00000000e+00]
+ [9.97740507e-01 2.25954619e-03]
+ [1.00920346e-18 1.00000000e+00]
+ [1.18133059e-15 1.00000000e+00]
+ [2.77423468e-29 1.00000000e+00]
+ [1.69582287e-22 1.00000000e+00]
+ [1.39098356e-05 9.99986053e-01]
+ [1.00326683e-23 1.00000000e+00]
+ [4.40394157e-27 1.00000000e+00]
+ [2.20015575e-03 9.97799814e-01]
+ [4.82701941e-17 1.00000000e+00]
+ [4.03484537e-19 1.00000000e+00]
+ [1.69237276e-21 1.00000000e+00]
+ [3.22856027e-13 1.00000000e+00]
+ [2.83977506e-21 1.00000000e+00]
+ [3.03906601e-21 1.00000000e+00]
+ [1.19476190e-05 9.99988079e-01]
+ [7.58435469e-14 1.00000000e+00]
+ [4.68461074e-19 1.00000000e+00]
+ [2.37433449e-03 9.97625649e-01]
+ [1.97298409e-21 1.00000000e+00]
+ [1.00000000e+00 1.91838978e-29]
+ [1.21152632e-12 1.00000000e+00]]
+[1 0 0 1 1 1 1 1 1 1 0 1 0 0 0 1 1 1 1 1 0 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ 0 0 1 0 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1]
+Image 1: selected_withPollution_3\Pol_106.jpg
+Predicted as :1
+Image 2: selected_withPollution_3\Pol_141.jpg
+Predicted as :0
+Image 3: selected_withPollution_3\Pol_147.jpg
+Predicted as :0
+Image 4: selected_withPollution_3\Pol_80.jpg
+Predicted as :1
+Image 5: selected_withPollution_3\Pol_81.jpg
+Predicted as :1
+Image 6: selected_withPollution_3\blur_Pol_115.jpg
+Predicted as :1
+Image 7: selected_withPollution_3\flip_Pol_199.jpg
+Predicted as :1
+Image 8: selected_withPollution_3\flip_Pol_27.jpg
+Predicted as :1
+Image 9: selected_withPollution_3\flip_Pol_65.jpg
+Predicted as :1
+Image 10: selected_withPollution_3\rot_pos_15_Pol_192.jpg
+Predicted as :1
+Image 11: selected_withPollution_3\rot_pos_15_Pol_42.jpg
+Predicted as :0
+Image 12: selected_withoutPollution_3\NoPol_130.jpg
+Predicted as :1
+Image 13: selected_withoutPollution_3\NoPol_150.jpg
+Predicted as :0
+Image 14: selected_withoutPollution_3\NoPol_170.jpg
+Predicted as :0
+Image 15: selected_withoutPollution_3\NoPol_173.jpg
+Predicted as :0
+Image 16: selected_withoutPollution_3\NoPol_177.jpg
+Predicted as :1
+Image 17: selected_withoutPollution_3\NoPol_198.jpg
+Predicted as :1
+Image 18: selected_withoutPollution_3\NoPol_209.jpg
+Predicted as :1
+Image 19: selected_withoutPollution_3\NoPol_236.jpg
+Predicted as :1
+Image 20: selected_withoutPollution_3\NoPol_24.jpg
+Predicted as :1
+Image 21: selected_withoutPollution_3\NoPol_241.jpg
+Predicted as :0
+Image 22: selected_withoutPollution_3\NoPol_257.jpg
+Predicted as :1
+Image 23: selected_withoutPollution_3\NoPol_281.jpg
+Predicted as :0
+Image 24: selected_withoutPollution_3\NoPol_284.jpg
+Predicted as :1
+Image 25: selected_withoutPollution_3\NoPol_291.jpg
+Predicted as :1
+Image 26: selected_withoutPollution_3\NoPol_NT_349.jpg
+Predicted as :1
+Image 27: selected_withoutPollution_3\blur_NoPol_153.jpg
+Predicted as :1
+Image 28: selected_withoutPollution_3\blur_NoPol_18.jpg
+Predicted as :1
+Image 29: selected_withoutPollution_3\blur_NoPol_276.jpg
+Predicted as :1
+Image 30: selected_withoutPollution_3\blur_NoPol_74.jpg
+Predicted as :1
+Image 31: selected_withoutPollution_3\flip_NoPol_100.jpg
+Predicted as :1
+Image 32: selected_withoutPollution_3\flip_NoPol_110.jpg
+Predicted as :1
+Image 33: selected_withoutPollution_3\flip_NoPol_152.jpg
+Predicted as :1
+Image 34: selected_withoutPollution_3\flip_NoPol_178.jpg
+Predicted as :1
+Image 35: selected_withoutPollution_3\flip_NoPol_189.jpg
+Predicted as :1
+Image 36: selected_withoutPollution_3\flip_NoPol_232.jpg
+Predicted as :1
+Image 37: selected_withoutPollution_3\flip_NoPol_238.jpg
+Predicted as :1
+Image 38: selected_withoutPollution_3\flip_NoPol_26.jpg
+Predicted as :0
+Image 39: selected_withoutPollution_3\flip_NoPol_262.jpg
+Predicted as :0
+Image 40: selected_withoutPollution_3\flip_NoPol_279.jpg
+Predicted as :1
+Image 41: selected_withoutPollution_3\flip_NoPol_290.jpg
+Predicted as :0
+Image 42: selected_withoutPollution_3\flip_NoPol_48.jpg
+Predicted as :1
+Image 43: selected_withoutPollution_3\flip_NoPol_61.jpg
+Predicted as :1
+Image 44: selected_withoutPollution_3\flip_NoPol_81.jpg
+Predicted as :1
+Image 45: selected_withoutPollution_3\flip_NoPol_94.jpg
+Predicted as :1
+Image 46: selected_withoutPollution_3\rot_neg_15_NoPol_140.jpg
+Predicted as :1
+Image 47: selected_withoutPollution_3\rot_neg_15_NoPol_204.jpg
+Predicted as :1
+Image 48: selected_withoutPollution_3\rot_neg_15_NoPol_251.jpg
+Predicted as :0
+Image 49: selected_withoutPollution_3\rot_neg_15_NoPol_257.jpg
+Predicted as :1
+Image 50: selected_withoutPollution_3\rot_neg_15_NoPol_270.jpg
+Predicted as :1
+Image 51: selected_withoutPollution_3\rot_neg_15_NoPol_282.jpg
+Predicted as :1
+Image 52: selected_withoutPollution_3\rot_neg_15_NoPol_290.jpg
+Predicted as :1
+Image 53: selected_withoutPollution_3\rot_neg_15_NoPol_63.jpg
+Predicted as :1
+Image 54: selected_withoutPollution_3\rot_neg_15_NoPol_97.jpg
+Predicted as :1
+Image 55: selected_withoutPollution_3\rot_neg_15_NoPol_NT_342.jpg
+Predicted as :1
+Image 56: selected_withoutPollution_3\rot_pos_15_NoPol_133.jpg
+Predicted as :1
+Image 57: selected_withoutPollution_3\rot_pos_15_NoPol_150.jpg
+Predicted as :1
+Image 58: selected_withoutPollution_3\rot_pos_15_NoPol_248.jpg
+Predicted as :1
+Image 59: selected_withoutPollution_3\rot_pos_15_NoPol_257.jpg
+Predicted as :1
+Image 60: selected_withoutPollution_3\rot_pos_15_NoPol_268.jpg
+Predicted as :1
+Image 61: selected_withoutPollution_3\rot_pos_15_NoPol_282.jpg
+Predicted as :1
+Image 62: selected_withoutPollution_3\rot_pos_15_NoPol_289.jpg
+Predicted as :1
+Image 63: selected_withoutPollution_3\rot_pos_15_NoPol_6.jpg
+Predicted as :1
+Image 64: selected_withoutPollution_3\rot_pos_15_NoPol_61.jpg
+Predicted as :1
+Image 65: selected_withoutPollution_3\rot_pos_15_NoPol_77.jpg
+Predicted as :1
+Image 66: selected_withoutPollution_3\rot_pos_15_NoPol_85.jpg
+Predicted as :1
+Image 67: selected_withoutPollution_3\rot_pos_15_NoPol_87.jpg
+Predicted as :1
+Image 68: selected_withoutPollution_3\rot_pos_15_NoPol_89.jpg
+Predicted as :0
+Image 69: selected_withoutPollution_3\rot_pos_15_NoPol_NT_321.jpg
+Predicted as :1
+C:\Users\Admin\PycharmProjects\Vehicle_Smoke\venv\lib\site-packages\keras\src\engine\training.py:3103: UserWarning: You are saving your model as an HDF5 file via `model.save()`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')`.
+  saving_api.save_model(
+
+Training ResNet50...
+Found 627 images belonging to 2 classes.
+Found 627 images belonging to 2 classes.
+Found 69 images belonging to 2 classes.
+Epoch 1/5
+20/20 [==============================] - 37s 2s/step - loss: 3.9604 - accuracy: 0.7352 - val_loss: 0.5204 - val_accuracy: 0.8406
+Epoch 2/5
+20/20 [==============================] - 30s 2s/step - loss: 1.2283 - accuracy: 0.7959 - val_loss: 0.7559 - val_accuracy: 0.6812
+Epoch 3/5
+20/20 [==============================] - 30s 1s/step - loss: 0.4571 - accuracy: 0.8246 - val_loss: 0.3621 - val_accuracy: 0.8841
+Epoch 4/5
+20/20 [==============================] - 28s 1s/step - loss: 0.2994 - accuracy: 0.8820 - val_loss: 0.2586 - val_accuracy: 0.8841
+Epoch 5/5
+20/20 [==============================] - 29s 1s/step - loss: 0.2973 - accuracy: 0.8788 - val_loss: 0.2229 - val_accuracy: 0.9130
+Loss for ResNet50 [3.960387706756592, 1.2283233404159546, 0.4570525288581848, 0.2994377613067627, 0.29730919003486633]
+Validation Loss for ResNet50 [0.5203807353973389, 0.7558896541595459, 0.36212268471717834, 0.25860360264778137, 0.2229258120059967]
+Accuracy for ResNet50 [0.7352471947669983, 0.7958532571792603, 0.8245614171028137, 0.8819776773452759, 0.8787878751754761]
+Validation Accuracy for ResNet50 [0.8405796885490417, 0.6811594367027283, 0.8840579986572266, 0.8840579986572266, 0.9130434989929199]
+3/3 [==============================] - 5s 753ms/step
+[[9.76930141e-01 2.30698325e-02]
+ [2.57608248e-03 9.97423887e-01]
+ [2.19977647e-02 9.78002250e-01]
+ [7.55290850e-04 9.99244690e-01]
+ [3.73959142e-06 9.99996305e-01]
+ [1.54567807e-08 1.00000000e+00]
+ [7.34467283e-02 9.26553249e-01]
+ [3.86309773e-01 6.13690257e-01]
+ [5.72131365e-04 9.99427855e-01]
+ [1.42731413e-01 8.57268572e-01]
+ [2.65015196e-03 9.97349858e-01]
+ [7.57559901e-03 9.92424369e-01]
+ [1.78274680e-02 9.82172549e-01]
+ [6.13567233e-03 9.93864298e-01]
+ [7.66262636e-02 9.23373699e-01]
+ [3.14236007e-04 9.99685764e-01]
+ [9.03964221e-01 9.60357711e-02]
+ [2.18937537e-04 9.99781072e-01]
+ [5.92245273e-02 9.40775454e-01]
+ [5.23255498e-04 9.99476731e-01]
+ [1.20314413e-04 9.99879718e-01]
+ [1.38497785e-01 8.61502171e-01]
+ [3.48434784e-03 9.96515632e-01]
+ [8.84596200e-04 9.99115407e-01]
+ [6.51257159e-03 9.93487358e-01]
+ [6.18411861e-02 9.38158810e-01]
+ [1.98696065e-03 9.98013020e-01]
+ [1.20600453e-02 9.87939954e-01]
+ [1.74384477e-04 9.99825656e-01]
+ [6.84101641e-01 3.15898418e-01]
+ [3.33754450e-01 6.66245520e-01]
+ [5.42977393e-01 4.57022548e-01]
+ [2.25146592e-01 7.74853408e-01]
+ [7.36749219e-03 9.92632449e-01]
+ [5.32936633e-01 4.67063367e-01]
+ [2.13133711e-02 9.78686631e-01]
+ [9.54684138e-01 4.53158505e-02]
+ [3.82715778e-04 9.99617219e-01]
+ [1.19078867e-01 8.80921185e-01]
+ [2.02654049e-01 7.97345936e-01]
+ [2.17986442e-02 9.78201389e-01]
+ [1.53114740e-03 9.98468816e-01]
+ [1.21153541e-01 8.78846467e-01]
+ [1.04138471e-01 8.95861506e-01]
+ [1.82836801e-01 8.17163169e-01]
+ [7.65842051e-05 9.99923468e-01]
+ [3.20849544e-03 9.96791542e-01]
+ [3.08304995e-01 6.91695094e-01]
+ [1.32869487e-03 9.98671293e-01]
+ [2.86764875e-02 9.71323490e-01]
+ [4.45914268e-03 9.95540798e-01]
+ [6.09473944e-01 3.90526026e-01]
+ [2.41934866e-01 7.58065164e-01]
+ [1.73753753e-04 9.99826252e-01]
+ [1.53103517e-03 9.98468935e-01]
+ [1.95469186e-01 8.04530799e-01]
+ [1.12457515e-03 9.98875439e-01]
+ [2.02359632e-01 7.97640324e-01]
+ [3.94456583e-04 9.99605596e-01]
+ [9.29551013e-03 9.90704477e-01]
+ [2.30328124e-06 9.99997735e-01]
+ [1.35017734e-04 9.99864936e-01]
+ [1.63892791e-01 8.36107254e-01]
+ [7.89049387e-01 2.10950583e-01]
+ [6.03059249e-04 9.99396920e-01]
+ [6.69444198e-05 9.99933004e-01]
+ [1.06533207e-01 8.93466830e-01]
+ [5.74714780e-01 4.25285250e-01]
+ [1.02475725e-01 8.97524238e-01]]
+[0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 0 1 0 1 1 0 1 0
+ 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 0 1]
+Image 1: selected_withPollution_3\Pol_106.jpg
+Predicted as :0
+Image 2: selected_withPollution_3\Pol_141.jpg
+Predicted as :1
+Image 3: selected_withPollution_3\Pol_147.jpg
+Predicted as :1
+Image 4: selected_withPollution_3\Pol_80.jpg
+Predicted as :1
+Image 5: selected_withPollution_3\Pol_81.jpg
+Predicted as :1
+Image 6: selected_withPollution_3\blur_Pol_115.jpg
+Predicted as :1
+Image 7: selected_withPollution_3\flip_Pol_199.jpg
+Predicted as :1
+Image 8: selected_withPollution_3\flip_Pol_27.jpg
+Predicted as :1
+Image 9: selected_withPollution_3\flip_Pol_65.jpg
+Predicted as :1
+Image 10: selected_withPollution_3\rot_pos_15_Pol_192.jpg
+Predicted as :1
+Image 11: selected_withPollution_3\rot_pos_15_Pol_42.jpg
+Predicted as :1
+Image 12: selected_withoutPollution_3\NoPol_130.jpg
+Predicted as :1
+Image 13: selected_withoutPollution_3\NoPol_150.jpg
+Predicted as :1
+Image 14: selected_withoutPollution_3\NoPol_170.jpg
+Predicted as :1
+Image 15: selected_withoutPollution_3\NoPol_173.jpg
+Predicted as :1
+Image 16: selected_withoutPollution_3\NoPol_177.jpg
+Predicted as :1
+Image 17: selected_withoutPollution_3\NoPol_198.jpg
+Predicted as :0
+Image 18: selected_withoutPollution_3\NoPol_209.jpg
+Predicted as :1
+Image 19: selected_withoutPollution_3\NoPol_236.jpg
+Predicted as :1
+Image 20: selected_withoutPollution_3\NoPol_24.jpg
+Predicted as :1
+Image 21: selected_withoutPollution_3\NoPol_241.jpg
+Predicted as :1
+Image 22: selected_withoutPollution_3\NoPol_257.jpg
+Predicted as :1
+Image 23: selected_withoutPollution_3\NoPol_281.jpg
+Predicted as :1
+Image 24: selected_withoutPollution_3\NoPol_284.jpg
+Predicted as :1
+Image 25: selected_withoutPollution_3\NoPol_291.jpg
+Predicted as :1
+Image 26: selected_withoutPollution_3\NoPol_NT_349.jpg
+Predicted as :1
+Image 27: selected_withoutPollution_3\blur_NoPol_153.jpg
+Predicted as :1
+Image 28: selected_withoutPollution_3\blur_NoPol_18.jpg
+Predicted as :1
+Image 29: selected_withoutPollution_3\blur_NoPol_276.jpg
+Predicted as :1
+Image 30: selected_withoutPollution_3\blur_NoPol_74.jpg
+Predicted as :0
+Image 31: selected_withoutPollution_3\flip_NoPol_100.jpg
+Predicted as :1
+Image 32: selected_withoutPollution_3\flip_NoPol_110.jpg
+Predicted as :0
+Image 33: selected_withoutPollution_3\flip_NoPol_152.jpg
+Predicted as :1
+Image 34: selected_withoutPollution_3\flip_NoPol_178.jpg
+Predicted as :1
+Image 35: selected_withoutPollution_3\flip_NoPol_189.jpg
+Predicted as :0
+Image 36: selected_withoutPollution_3\flip_NoPol_232.jpg
+Predicted as :1
+Image 37: selected_withoutPollution_3\flip_NoPol_238.jpg
+Predicted as :0
+Image 38: selected_withoutPollution_3\flip_NoPol_26.jpg
+Predicted as :1
+Image 39: selected_withoutPollution_3\flip_NoPol_262.jpg
+Predicted as :1
+Image 40: selected_withoutPollution_3\flip_NoPol_279.jpg
+Predicted as :1
+Image 41: selected_withoutPollution_3\flip_NoPol_290.jpg
+Predicted as :1
+Image 42: selected_withoutPollution_3\flip_NoPol_48.jpg
+Predicted as :1
+Image 43: selected_withoutPollution_3\flip_NoPol_61.jpg
+Predicted as :1
+Image 44: selected_withoutPollution_3\flip_NoPol_81.jpg
+Predicted as :1
+Image 45: selected_withoutPollution_3\flip_NoPol_94.jpg
+Predicted as :1
+Image 46: selected_withoutPollution_3\rot_neg_15_NoPol_140.jpg
+Predicted as :1
+Image 47: selected_withoutPollution_3\rot_neg_15_NoPol_204.jpg
+Predicted as :1
+Image 48: selected_withoutPollution_3\rot_neg_15_NoPol_251.jpg
+Predicted as :1
+Image 49: selected_withoutPollution_3\rot_neg_15_NoPol_257.jpg
+Predicted as :1
+Image 50: selected_withoutPollution_3\rot_neg_15_NoPol_270.jpg
+Predicted as :1
+Image 51: selected_withoutPollution_3\rot_neg_15_NoPol_282.jpg
+Predicted as :1
+Image 52: selected_withoutPollution_3\rot_neg_15_NoPol_290.jpg
+Predicted as :0
+Image 53: selected_withoutPollution_3\rot_neg_15_NoPol_63.jpg
+Predicted as :1
+Image 54: selected_withoutPollution_3\rot_neg_15_NoPol_97.jpg
+Predicted as :1
+Image 55: selected_withoutPollution_3\rot_neg_15_NoPol_NT_342.jpg
+Predicted as :1
+Image 56: selected_withoutPollution_3\rot_pos_15_NoPol_133.jpg
+Predicted as :1
+Image 57: selected_withoutPollution_3\rot_pos_15_NoPol_150.jpg
+Predicted as :1
+Image 58: selected_withoutPollution_3\rot_pos_15_NoPol_248.jpg
+Predicted as :1
+Image 59: selected_withoutPollution_3\rot_pos_15_NoPol_257.jpg
+Predicted as :1
+Image 60: selected_withoutPollution_3\rot_pos_15_NoPol_268.jpg
+Predicted as :1
+Image 61: selected_withoutPollution_3\rot_pos_15_NoPol_282.jpg
+Predicted as :1
+Image 62: selected_withoutPollution_3\rot_pos_15_NoPol_289.jpg
+Predicted as :1
+Image 63: selected_withoutPollution_3\rot_pos_15_NoPol_6.jpg
+Predicted as :1
+Image 64: selected_withoutPollution_3\rot_pos_15_NoPol_61.jpg
+Predicted as :0
+Image 65: selected_withoutPollution_3\rot_pos_15_NoPol_77.jpg
+Predicted as :1
+Image 66: selected_withoutPollution_3\rot_pos_15_NoPol_85.jpg
+Predicted as :1
+Image 67: selected_withoutPollution_3\rot_pos_15_NoPol_87.jpg
+Predicted as :1
+Image 68: selected_withoutPollution_3\rot_pos_15_NoPol_89.jpg
+Predicted as :0
+Image 69: selected_withoutPollution_3\rot_pos_15_NoPol_NT_321.jpg
+Predicted as :1
+
+Training MobileNetV3Small...
+Found 627 images belonging to 2 classes.
+Found 627 images belonging to 2 classes.
+Found 69 images belonging to 2 classes.
+Epoch 1/5
+20/20 [==============================] - 16s 501ms/step - loss: 0.7932 - accuracy: 0.7767 - val_loss: 0.7578 - val_accuracy: 0.8406
+Epoch 2/5
+20/20 [==============================] - 9s 427ms/step - loss: 0.5547 - accuracy: 0.7927 - val_loss: 0.4001 - val_accuracy: 0.8406
+Epoch 3/5
+20/20 [==============================] - 8s 406ms/step - loss: 0.4616 - accuracy: 0.8278 - val_loss: 0.2898 - val_accuracy: 0.8696
+Epoch 4/5
+20/20 [==============================] - 8s 416ms/step - loss: 0.3192 - accuracy: 0.8644 - val_loss: 0.2940 - val_accuracy: 0.8696
+Epoch 5/5
+20/20 [==============================] - 8s 394ms/step - loss: 0.3206 - accuracy: 0.8772 - val_loss: 0.2858 - val_accuracy: 0.8696
+Loss for MobileNetV3Small [0.7932387590408325, 0.5546943545341492, 0.4615640640258789, 0.31923961639404297, 0.3206096589565277]
+Validation Loss for MobileNetV3Small [0.7577527165412903, 0.4000574052333832, 0.2897719740867615, 0.29402780532836914, 0.2858394384384155]
+Accuracy for MobileNetV3Small [0.7767145037651062, 0.7926634550094604, 0.8277512192726135, 0.8644338250160217, 0.8771929740905762]
+Validation Accuracy for MobileNetV3Small [0.8405796885490417, 0.8405796885490417, 0.8695651888847351, 0.8695651888847351, 0.8695651888847351]
+3/3 [==============================] - 1s 79ms/step
+[[5.50275482e-02 9.44972396e-01]
+ [1.21068051e-02 9.87893164e-01]
+ [2.76019335e-01 7.23980725e-01]
+ [9.36087668e-02 9.06391203e-01]
+ [3.83903738e-03 9.96160984e-01]
+ [1.02698520e-01 8.97301495e-01]
+ [7.62222707e-03 9.92377758e-01]
+ [9.34407115e-03 9.90655959e-01]
+ [3.31353247e-01 6.68646812e-01]
+ [1.40181929e-01 8.59818101e-01]
+ [2.00701859e-02 9.79929805e-01]
+ [9.65055525e-02 9.03494418e-01]
+ [4.86574732e-02 9.51342523e-01]
+ [1.71587527e-01 8.28412473e-01]
+ [2.08137006e-01 7.91863024e-01]
+ [2.34410241e-02 9.76558924e-01]
+ [8.00457746e-02 9.19954240e-01]
+ [4.07323539e-02 9.59267676e-01]
+ [3.95097025e-02 9.60490286e-01]
+ [1.25696629e-01 8.74303281e-01]
+ [4.75258052e-01 5.24741948e-01]
+ [1.45466909e-01 8.54533136e-01]
+ [1.99506178e-01 8.00493777e-01]
+ [3.60621884e-02 9.63937819e-01]
+ [5.87343611e-02 9.41265583e-01]
+ [5.92913181e-02 9.40708697e-01]
+ [2.65063718e-03 9.97349381e-01]
+ [2.44242504e-01 7.55757570e-01]
+ [1.60458516e-02 9.83954191e-01]
+ [7.65194418e-03 9.92348075e-01]
+ [8.28885380e-03 9.91711140e-01]
+ [3.02821049e-03 9.96971726e-01]
+ [2.58628577e-01 7.41371393e-01]
+ [4.99045178e-02 9.50095534e-01]
+ [3.17658968e-02 9.68234122e-01]
+ [5.15284427e-02 9.48471606e-01]
+ [3.66772890e-01 6.33227110e-01]
+ [3.03969622e-01 6.96030378e-01]
+ [1.57520279e-01 8.42479646e-01]
+ [1.70667171e-01 8.29332829e-01]
+ [6.70713112e-02 9.32928622e-01]
+ [1.61623150e-01 8.38376880e-01]
+ [1.72679722e-02 9.82731998e-01]
+ [1.40804965e-02 9.85919476e-01]
+ [6.31453749e-03 9.93685424e-01]
+ [3.38144153e-01 6.61855936e-01]
+ [4.87377942e-02 9.51262236e-01]
+ [1.26768351e-01 8.73231649e-01]
+ [2.97076821e-01 7.02923179e-01]
+ [2.72001147e-01 7.27998793e-01]
+ [7.03293502e-01 2.96706438e-01]
+ [1.40228927e-01 8.59771132e-01]
+ [4.94565815e-03 9.95054364e-01]
+ [5.37030073e-03 9.94629622e-01]
+ [1.62779056e-02 9.83722150e-01]
+ [5.47036668e-03 9.94529665e-01]
+ [3.47699046e-01 6.52300894e-01]
+ [2.85843643e-03 9.97141540e-01]
+ [6.83193505e-02 9.31680620e-01]
+ [1.20322756e-01 8.79677236e-01]
+ [2.07912084e-02 9.79208827e-01]
+ [1.10422403e-01 8.89577568e-01]
+ [1.20260781e-02 9.87973928e-01]
+ [2.80952901e-02 9.71904755e-01]
+ [7.02668098e-04 9.99297261e-01]
+ [1.33090513e-02 9.86690998e-01]
+ [1.74820069e-02 9.82518017e-01]
+ [7.85595119e-01 2.14404941e-01]
+ [2.92369515e-01 7.07630515e-01]]
+[1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1]
+Image 1: selected_withPollution_3\Pol_106.jpg
+Predicted as :1
+Image 2: selected_withPollution_3\Pol_141.jpg
+Predicted as :1
+Image 3: selected_withPollution_3\Pol_147.jpg
+Predicted as :1
+Image 4: selected_withPollution_3\Pol_80.jpg
+Predicted as :1
+Image 5: selected_withPollution_3\Pol_81.jpg
+Predicted as :1
+Image 6: selected_withPollution_3\blur_Pol_115.jpg
+Predicted as :1
+Image 7: selected_withPollution_3\flip_Pol_199.jpg
+Predicted as :1
+Image 8: selected_withPollution_3\flip_Pol_27.jpg
+Predicted as :1
+Image 9: selected_withPollution_3\flip_Pol_65.jpg
+Predicted as :1
+Image 10: selected_withPollution_3\rot_pos_15_Pol_192.jpg
+Predicted as :1
+Image 11: selected_withPollution_3\rot_pos_15_Pol_42.jpg
+Predicted as :1
+Image 12: selected_withoutPollution_3\NoPol_130.jpg
+Predicted as :1
+Image 13: selected_withoutPollution_3\NoPol_150.jpg
+Predicted as :1
+Image 14: selected_withoutPollution_3\NoPol_170.jpg
+Predicted as :1
+Image 15: selected_withoutPollution_3\NoPol_173.jpg
+Predicted as :1
+Image 16: selected_withoutPollution_3\NoPol_177.jpg
+Predicted as :1
+Image 17: selected_withoutPollution_3\NoPol_198.jpg
+Predicted as :1
+Image 18: selected_withoutPollution_3\NoPol_209.jpg
+Predicted as :1
+Image 19: selected_withoutPollution_3\NoPol_236.jpg
+Predicted as :1
+Image 20: selected_withoutPollution_3\NoPol_24.jpg
+Predicted as :1
+Image 21: selected_withoutPollution_3\NoPol_241.jpg
+Predicted as :1
+Image 22: selected_withoutPollution_3\NoPol_257.jpg
+Predicted as :1
+Image 23: selected_withoutPollution_3\NoPol_281.jpg
+Predicted as :1
+Image 24: selected_withoutPollution_3\NoPol_284.jpg
+Predicted as :1
+Image 25: selected_withoutPollution_3\NoPol_291.jpg
+Predicted as :1
+Image 26: selected_withoutPollution_3\NoPol_NT_349.jpg
+Predicted as :1
+Image 27: selected_withoutPollution_3\blur_NoPol_153.jpg
+Predicted as :1
+Image 28: selected_withoutPollution_3\blur_NoPol_18.jpg
+Predicted as :1
+Image 29: selected_withoutPollution_3\blur_NoPol_276.jpg
+Predicted as :1
+Image 30: selected_withoutPollution_3\blur_NoPol_74.jpg
+Predicted as :1
+Image 31: selected_withoutPollution_3\flip_NoPol_100.jpg
+Predicted as :1
+Image 32: selected_withoutPollution_3\flip_NoPol_110.jpg
+Predicted as :1
+Image 33: selected_withoutPollution_3\flip_NoPol_152.jpg
+Predicted as :1
+Image 34: selected_withoutPollution_3\flip_NoPol_178.jpg
+Predicted as :1
+Image 35: selected_withoutPollution_3\flip_NoPol_189.jpg
+Predicted as :1
+Image 36: selected_withoutPollution_3\flip_NoPol_232.jpg
+Predicted as :1
+Image 37: selected_withoutPollution_3\flip_NoPol_238.jpg
+Predicted as :1
+Image 38: selected_withoutPollution_3\flip_NoPol_26.jpg
+Predicted as :1
+Image 39: selected_withoutPollution_3\flip_NoPol_262.jpg
+Predicted as :1
+Image 40: selected_withoutPollution_3\flip_NoPol_279.jpg
+Predicted as :1
+Image 41: selected_withoutPollution_3\flip_NoPol_290.jpg
+Predicted as :1
+Image 42: selected_withoutPollution_3\flip_NoPol_48.jpg
+Predicted as :1
+Image 43: selected_withoutPollution_3\flip_NoPol_61.jpg
+Predicted as :1
+Image 44: selected_withoutPollution_3\flip_NoPol_81.jpg
+Predicted as :1
+Image 45: selected_withoutPollution_3\flip_NoPol_94.jpg
+Predicted as :1
+Image 46: selected_withoutPollution_3\rot_neg_15_NoPol_140.jpg
+Predicted as :1
+Image 47: selected_withoutPollution_3\rot_neg_15_NoPol_204.jpg
+Predicted as :1
+Image 48: selected_withoutPollution_3\rot_neg_15_NoPol_251.jpg
+Predicted as :1
+Image 49: selected_withoutPollution_3\rot_neg_15_NoPol_257.jpg
+Predicted as :1
+Image 50: selected_withoutPollution_3\rot_neg_15_NoPol_270.jpg
+Predicted as :1
+Image 51: selected_withoutPollution_3\rot_neg_15_NoPol_282.jpg
+Predicted as :0
+Image 52: selected_withoutPollution_3\rot_neg_15_NoPol_290.jpg
+Predicted as :1
+Image 53: selected_withoutPollution_3\rot_neg_15_NoPol_63.jpg
+Predicted as :1
+Image 54: selected_withoutPollution_3\rot_neg_15_NoPol_97.jpg
+Predicted as :1
+Image 55: selected_withoutPollution_3\rot_neg_15_NoPol_NT_342.jpg
+Predicted as :1
+Image 56: selected_withoutPollution_3\rot_pos_15_NoPol_133.jpg
+Predicted as :1
+Image 57: selected_withoutPollution_3\rot_pos_15_NoPol_150.jpg
+Predicted as :1
+Image 58: selected_withoutPollution_3\rot_pos_15_NoPol_248.jpg
+Predicted as :1
+Image 59: selected_withoutPollution_3\rot_pos_15_NoPol_257.jpg
+Predicted as :1
+Image 60: selected_withoutPollution_3\rot_pos_15_NoPol_268.jpg
+Predicted as :1
+Image 61: selected_withoutPollution_3\rot_pos_15_NoPol_282.jpg
+Predicted as :1
+Image 62: selected_withoutPollution_3\rot_pos_15_NoPol_289.jpg
+Predicted as :1
+Image 63: selected_withoutPollution_3\rot_pos_15_NoPol_6.jpg
+Predicted as :1
+Image 64: selected_withoutPollution_3\rot_pos_15_NoPol_61.jpg
+Predicted as :1
+Image 65: selected_withoutPollution_3\rot_pos_15_NoPol_77.jpg
+Predicted as :1
+Image 66: selected_withoutPollution_3\rot_pos_15_NoPol_85.jpg
+Predicted as :1
+Image 67: selected_withoutPollution_3\rot_pos_15_NoPol_87.jpg
+Predicted as :1
+Image 68: selected_withoutPollution_3\rot_pos_15_NoPol_89.jpg
+Predicted as :0
+Image 69: selected_withoutPollution_3\rot_pos_15_NoPol_NT_321.jpg
+Predicted as :1
+
+Training InceptionResNetV2...
+Found 627 images belonging to 2 classes.
+Found 627 images belonging to 2 classes.
+Found 69 images belonging to 2 classes.
+Epoch 1/5
+20/20 [==============================] - 48s 2s/step - loss: 0.4320 - accuracy: 0.9522 - val_loss: 0.2690 - val_accuracy: 0.9565
+Epoch 2/5
+20/20 [==============================] - 139s 7s/step - loss: 0.1914 - accuracy: 0.9713 - val_loss: 0.4547 - val_accuracy: 0.9420
+Epoch 3/5
+20/20 [==============================] - 214s 11s/step - loss: 0.4158 - accuracy: 0.9585 - val_loss: 0.0592 - val_accuracy: 0.9710
+Epoch 4/5
+20/20 [==============================] - 255s 13s/step - loss: 0.3645 - accuracy: 0.9745 - val_loss: 0.0126 - val_accuracy: 1.0000
+Epoch 5/5
+20/20 [==============================] - 313s 16s/step - loss: 0.1898 - accuracy: 0.9809 - val_loss: 0.0034 - val_accuracy: 1.0000
+Loss for InceptionResNetV2 [0.4319849908351898, 0.19142590463161469, 0.4158153235912323, 0.3645075857639313, 0.18976165354251862]
+Validation Loss for InceptionResNetV2 [0.26899442076683044, 0.4546700716018677, 0.059191200882196426, 0.012593530118465424, 0.0033761265221983194]
+Accuracy for InceptionResNetV2 [0.9521530866622925, 0.9712918400764465, 0.9585326910018921, 0.9744816422462463, 0.980861246585846]
+Validation Accuracy for InceptionResNetV2 [0.95652174949646, 0.9420289993286133, 0.9710144996643066, 1.0, 1.0]
+3/3 [==============================] - 25s 6s/step
+[[5.51364699e-22 1.00000000e+00]
+ [6.70475089e-08 9.99999881e-01]
+ [9.99999523e-01 4.32833957e-07]
+ [5.49158035e-16 1.00000000e+00]
+ [2.30573672e-29 1.00000000e+00]
+ [4.32677008e-03 9.95673239e-01]
+ [9.12515956e-18 1.00000000e+00]
+ [2.68655920e-13 1.00000000e+00]
+ [1.30883637e-15 1.00000000e+00]
+ [1.94129859e-22 1.00000000e+00]
+ [1.00000000e+00 5.89516717e-13]
+ [9.99986172e-01 1.38815176e-05]
+ [4.40034438e-21 1.00000000e+00]
+ [1.00000000e+00 2.48826476e-25]
+ [1.00000000e+00 9.34956624e-20]
+ [2.14517539e-16 1.00000000e+00]
+ [1.03489206e-09 1.00000000e+00]
+ [0.00000000e+00 1.00000000e+00]
+ [5.78234041e-19 1.00000000e+00]
+ [2.30859592e-15 1.00000000e+00]
+ [5.01547829e-17 1.00000000e+00]
+ [4.63541635e-22 1.00000000e+00]
+ [1.65023753e-23 1.00000000e+00]
+ [3.86479604e-09 1.00000000e+00]
+ [1.55662291e-18 1.00000000e+00]
+ [6.86635135e-36 1.00000000e+00]
+ [1.29478712e-08 1.00000000e+00]
+ [3.91343141e-22 1.00000000e+00]
+ [1.00000000e+00 7.15460330e-12]
+ [1.95293849e-21 1.00000000e+00]
+ [9.99978065e-01 2.19203539e-05]
+ [8.49079773e-26 1.00000000e+00]
+ [2.46120941e-17 1.00000000e+00]
+ [2.34820323e-20 1.00000000e+00]
+ [2.37201263e-08 1.00000000e+00]
+ [2.08521448e-21 1.00000000e+00]
+ [1.57678439e-22 1.00000000e+00]
+ [5.14273255e-23 1.00000000e+00]
+ [8.11203182e-01 1.88796893e-01]
+ [2.37383342e-22 1.00000000e+00]
+ [5.34120779e-18 1.00000000e+00]
+ [3.32570842e-08 1.00000000e+00]
+ [1.68135158e-34 1.00000000e+00]
+ [2.33328539e-33 1.00000000e+00]
+ [5.97220993e-15 1.00000000e+00]
+ [6.21821594e-10 1.00000000e+00]
+ [9.99916434e-01 8.35706887e-05]
+ [6.32874749e-19 1.00000000e+00]
+ [1.89431254e-02 9.81056869e-01]
+ [7.43223396e-20 1.00000000e+00]
+ [8.08339607e-25 1.00000000e+00]
+ [7.14041881e-10 1.00000000e+00]
+ [3.09640390e-15 1.00000000e+00]
+ [1.35062030e-04 9.99864936e-01]
+ [1.23720484e-26 1.00000000e+00]
+ [4.76565003e-11 1.00000000e+00]
+ [4.38556897e-26 1.00000000e+00]
+ [8.93469923e-13 1.00000000e+00]
+ [1.17007089e-19 1.00000000e+00]
+ [9.70931302e-17 1.00000000e+00]
+ [4.66023782e-11 1.00000000e+00]
+ [1.00000000e+00 9.99298893e-15]
+ [1.00000000e+00 3.08406512e-13]
+ [4.39437792e-11 1.00000000e+00]
+ [8.13820536e-29 1.00000000e+00]
+ [3.32700134e-09 1.00000000e+00]
+ [8.96270708e-17 1.00000000e+00]
+ [4.77701916e-29 1.00000000e+00]
+ [3.90014103e-28 1.00000000e+00]]
+[1 1 0 1 1 1 1 1 1 1 0 0 1 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 0 1 1 1 1 1 1
+ 1 0 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 1 1 1 1 1 1]
+Image 1: selected_withPollution_3\Pol_106.jpg
+Predicted as :1
+Image 2: selected_withPollution_3\Pol_141.jpg
+Predicted as :1
+Image 3: selected_withPollution_3\Pol_147.jpg
+Predicted as :0
+Image 4: selected_withPollution_3\Pol_80.jpg
+Predicted as :1
+Image 5: selected_withPollution_3\Pol_81.jpg
+Predicted as :1
+Image 6: selected_withPollution_3\blur_Pol_115.jpg
+Predicted as :1
+Image 7: selected_withPollution_3\flip_Pol_199.jpg
+Predicted as :1
+Image 8: selected_withPollution_3\flip_Pol_27.jpg
+Predicted as :1
+Image 9: selected_withPollution_3\flip_Pol_65.jpg
+Predicted as :1
+Image 10: selected_withPollution_3\rot_pos_15_Pol_192.jpg
+Predicted as :1
+Image 11: selected_withPollution_3\rot_pos_15_Pol_42.jpg
+Predicted as :0
+Image 12: selected_withoutPollution_3\NoPol_130.jpg
+Predicted as :0
+Image 13: selected_withoutPollution_3\NoPol_150.jpg
+Predicted as :1
+Image 14: selected_withoutPollution_3\NoPol_170.jpg
+Predicted as :0
+Image 15: selected_withoutPollution_3\NoPol_173.jpg
+Predicted as :0
+Image 16: selected_withoutPollution_3\NoPol_177.jpg
+Predicted as :1
+Image 17: selected_withoutPollution_3\NoPol_198.jpg
+Predicted as :1
+Image 18: selected_withoutPollution_3\NoPol_209.jpg
+Predicted as :1
+Image 19: selected_withoutPollution_3\NoPol_236.jpg
+Predicted as :1
+Image 20: selected_withoutPollution_3\NoPol_24.jpg
+Predicted as :1
+Image 21: selected_withoutPollution_3\NoPol_241.jpg
+Predicted as :1
+Image 22: selected_withoutPollution_3\NoPol_257.jpg
+Predicted as :1
+Image 23: selected_withoutPollution_3\NoPol_281.jpg
+Predicted as :1
+Image 24: selected_withoutPollution_3\NoPol_284.jpg
+Predicted as :1
+Image 25: selected_withoutPollution_3\NoPol_291.jpg
+Predicted as :1
+Image 26: selected_withoutPollution_3\NoPol_NT_349.jpg
+Predicted as :1
+Image 27: selected_withoutPollution_3\blur_NoPol_153.jpg
+Predicted as :1
+Image 28: selected_withoutPollution_3\blur_NoPol_18.jpg
+Predicted as :1
+Image 29: selected_withoutPollution_3\blur_NoPol_276.jpg
+Predicted as :0
+Image 30: selected_withoutPollution_3\blur_NoPol_74.jpg
+Predicted as :1
+Image 31: selected_withoutPollution_3\flip_NoPol_100.jpg
+Predicted as :0
+Image 32: selected_withoutPollution_3\flip_NoPol_110.jpg
+Predicted as :1
+Image 33: selected_withoutPollution_3\flip_NoPol_152.jpg
+Predicted as :1
+Image 34: selected_withoutPollution_3\flip_NoPol_178.jpg
+Predicted as :1
+Image 35: selected_withoutPollution_3\flip_NoPol_189.jpg
+Predicted as :1
+Image 36: selected_withoutPollution_3\flip_NoPol_232.jpg
+Predicted as :1
+Image 37: selected_withoutPollution_3\flip_NoPol_238.jpg
+Predicted as :1
+Image 38: selected_withoutPollution_3\flip_NoPol_26.jpg
+Predicted as :1
+Image 39: selected_withoutPollution_3\flip_NoPol_262.jpg
+Predicted as :0
+Image 40: selected_withoutPollution_3\flip_NoPol_279.jpg
+Predicted as :1
+Image 41: selected_withoutPollution_3\flip_NoPol_290.jpg
+Predicted as :1
+Image 42: selected_withoutPollution_3\flip_NoPol_48.jpg
+Predicted as :1
+Image 43: selected_withoutPollution_3\flip_NoPol_61.jpg
+Predicted as :1
+Image 44: selected_withoutPollution_3\flip_NoPol_81.jpg
+Predicted as :1
+Image 45: selected_withoutPollution_3\flip_NoPol_94.jpg
+Predicted as :1
+Image 46: selected_withoutPollution_3\rot_neg_15_NoPol_140.jpg
+Predicted as :1
+Image 47: selected_withoutPollution_3\rot_neg_15_NoPol_204.jpg
+Predicted as :0
+Image 48: selected_withoutPollution_3\rot_neg_15_NoPol_251.jpg
+Predicted as :1
+Image 49: selected_withoutPollution_3\rot_neg_15_NoPol_257.jpg
+Predicted as :1
+Image 50: selected_withoutPollution_3\rot_neg_15_NoPol_270.jpg
+Predicted as :1
+Image 51: selected_withoutPollution_3\rot_neg_15_NoPol_282.jpg
+Predicted as :1
+Image 52: selected_withoutPollution_3\rot_neg_15_NoPol_290.jpg
+Predicted as :1
+Image 53: selected_withoutPollution_3\rot_neg_15_NoPol_63.jpg
+Predicted as :1
+Image 54: selected_withoutPollution_3\rot_neg_15_NoPol_97.jpg
+Predicted as :1
+Image 55: selected_withoutPollution_3\rot_neg_15_NoPol_NT_342.jpg
+Predicted as :1
+Image 56: selected_withoutPollution_3\rot_pos_15_NoPol_133.jpg
+Predicted as :1
+Image 57: selected_withoutPollution_3\rot_pos_15_NoPol_150.jpg
+Predicted as :1
+Image 58: selected_withoutPollution_3\rot_pos_15_NoPol_248.jpg
+Predicted as :1
+Image 59: selected_withoutPollution_3\rot_pos_15_NoPol_257.jpg
+Predicted as :1
+Image 60: selected_withoutPollution_3\rot_pos_15_NoPol_268.jpg
+Predicted as :1
+Image 61: selected_withoutPollution_3\rot_pos_15_NoPol_282.jpg
+Predicted as :1
+Image 62: selected_withoutPollution_3\rot_pos_15_NoPol_289.jpg
+Predicted as :0
+Image 63: selected_withoutPollution_3\rot_pos_15_NoPol_6.jpg
+Predicted as :0
+Image 64: selected_withoutPollution_3\rot_pos_15_NoPol_61.jpg
+Predicted as :1
+Image 65: selected_withoutPollution_3\rot_pos_15_NoPol_77.jpg
+Predicted as :1
+Image 66: selected_withoutPollution_3\rot_pos_15_NoPol_85.jpg
+Predicted as :1
+Image 67: selected_withoutPollution_3\rot_pos_15_NoPol_87.jpg
+Predicted as :1
+Image 68: selected_withoutPollution_3\rot_pos_15_NoPol_89.jpg
+Predicted as :1
+Image 69: selected_withoutPollution_3\rot_pos_15_NoPol_NT_321.jpg
+Predicted as :1
+
+Training VGG16...
+Found 627 images belonging to 2 classes.
+Found 627 images belonging to 2 classes.
+Found 69 images belonging to 2 classes.
+Epoch 1/5
+20/20 [==============================] - 170s 8s/step - loss: 0.2317 - accuracy: 0.9123 - val_loss: 0.0539 - val_accuracy: 0.9855
+Epoch 2/5
+20/20 [==============================] - 60s 3s/step - loss: 0.0924 - accuracy: 0.9649 - val_loss: 0.1000 - val_accuracy: 0.9565
+Epoch 3/5
+20/20 [==============================] - 59s 3s/step - loss: 0.0525 - accuracy: 0.9809 - val_loss: 0.0427 - val_accuracy: 0.9710
+Epoch 4/5
+20/20 [==============================] - 59s 3s/step - loss: 0.0321 - accuracy: 0.9936 - val_loss: 0.0283 - val_accuracy: 1.0000
+Epoch 5/5
+20/20 [==============================] - 3015s 158s/step - loss: 0.0287 - accuracy: 0.9936 - val_loss: 0.0311 - val_accuracy: 0.9855
+Loss for VGG16 [0.23165017366409302, 0.09239287674427032, 0.05251077935099602, 0.03207796439528465, 0.028675492852926254]
+Validation Loss for VGG16 [0.05387783795595169, 0.09995722770690918, 0.04269564524292946, 0.028341542929410934, 0.031061038374900818]
+Accuracy for VGG16 [0.9122806787490845, 0.9649122953414917, 0.980861246585846, 0.9936203956604004, 0.9936203956604004]
+Validation Accuracy for VGG16 [0.9855072498321533, 0.95652174949646, 0.9710144996643066, 1.0, 0.9855072498321533]
+1/3 [=========>....................] - ETA: 7sWARNING:tensorflow:5 out of the last 13 calls to <function Model.make_predict_function.<locals>.predict_function at 0x000001CCA73A54C0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+3/3 [==============================] - 20s 8s/step
+[[1.7754249e-07 9.9999988e-01]
+ [1.5902277e-03 9.9840975e-01]
+ [2.7666397e-06 9.9999726e-01]
+ [7.1022540e-02 9.2897749e-01]
+ [8.1715225e-05 9.9991822e-01]
+ [8.6804950e-01 1.3195051e-01]
+ [9.9982113e-01 1.7891962e-04]
+ [7.1427822e-03 9.9285722e-01]
+ [9.9998951e-01 1.0476577e-05]
+ [5.2525580e-04 9.9947482e-01]
+ [9.9462777e-01 5.3722807e-03]
+ [6.6520348e-05 9.9993348e-01]
+ [3.9235801e-03 9.9607641e-01]
+ [9.2835154e-07 9.9999905e-01]
+ [1.4532376e-02 9.8546761e-01]
+ [1.8416186e-03 9.9815840e-01]
+ [4.2051066e-05 9.9995792e-01]
+ [4.9041207e-09 1.0000000e+00]
+ [6.8151036e-07 9.9999928e-01]
+ [3.4999342e-05 9.9996495e-01]
+ [2.9227273e-08 1.0000000e+00]
+ [9.8061210e-01 1.9387865e-02]
+ [1.4599201e-03 9.9854004e-01]
+ [4.9097151e-05 9.9995089e-01]
+ [9.4715887e-01 5.2841112e-02]
+ [8.4914064e-01 1.5085933e-01]
+ [2.1618458e-05 9.9997842e-01]
+ [2.8837068e-04 9.9971157e-01]
+ [2.6296245e-02 9.7370380e-01]
+ [7.8777380e-02 9.2122263e-01]
+ [1.2208356e-01 8.7791640e-01]
+ [1.1713188e-06 9.9999881e-01]
+ [2.3197270e-08 1.0000000e+00]
+ [1.3940380e-03 9.9860603e-01]
+ [6.3932291e-03 9.9360681e-01]
+ [6.6905748e-05 9.9993312e-01]
+ [3.2788214e-06 9.9999666e-01]
+ [3.7708014e-05 9.9996233e-01]
+ [2.8844801e-04 9.9971157e-01]
+ [7.8444759e-04 9.9921548e-01]
+ [2.3749439e-10 1.0000000e+00]
+ [2.0502955e-02 9.7949708e-01]
+ [1.1254787e-02 9.8874515e-01]
+ [3.0574477e-03 9.9694258e-01]
+ [2.0026664e-05 9.9997997e-01]
+ [8.0461476e-08 9.9999988e-01]
+ [1.8614946e-01 8.1385052e-01]
+ [9.9923062e-01 7.6938281e-04]
+ [3.4439438e-06 9.9999654e-01]
+ [9.9997592e-01 2.4116292e-05]
+ [9.9352610e-01 6.4738938e-03]
+ [5.3585112e-01 4.6414891e-01]
+ [2.6025796e-06 9.9999738e-01]
+ [5.0203630e-06 9.9999499e-01]
+ [9.1067857e-01 8.9321479e-02]
+ [1.4105151e-04 9.9985898e-01]
+ [4.2369789e-05 9.9995768e-01]
+ [1.8993100e-02 9.8100692e-01]
+ [5.9266161e-04 9.9940729e-01]
+ [2.2470918e-01 7.7529085e-01]
+ [5.6898102e-06 9.9999428e-01]
+ [8.5545726e-05 9.9991441e-01]
+ [7.3046214e-03 9.9269545e-01]
+ [5.7372352e-04 9.9942625e-01]
+ [1.3095153e-02 9.8690480e-01]
+ [2.3558261e-04 9.9976438e-01]
+ [2.0201987e-05 9.9997985e-01]
+ [1.6047472e-06 9.9999845e-01]
+ [3.3461274e-07 9.9999964e-01]]
+[1 1 1 1 1 0 0 1 0 1 0 1 1 1 1 1 1 1 1 1 1 0 1 1 0 0 1 1 1 1 1 1 1 1 1 1 1
+ 1 1 1 1 1 1 1 1 1 1 0 1 0 0 0 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1]
+Image 1: selected_withPollution_3\Pol_106.jpg
+Predicted as :1
+Image 2: selected_withPollution_3\Pol_141.jpg
+Predicted as :1
+Image 3: selected_withPollution_3\Pol_147.jpg
+Predicted as :1
+Image 4: selected_withPollution_3\Pol_80.jpg
+Predicted as :1
+Image 5: selected_withPollution_3\Pol_81.jpg
+Predicted as :1
+Image 6: selected_withPollution_3\blur_Pol_115.jpg
+Predicted as :0
+Image 7: selected_withPollution_3\flip_Pol_199.jpg
+Predicted as :0
+Image 8: selected_withPollution_3\flip_Pol_27.jpg
+Predicted as :1
+Image 9: selected_withPollution_3\flip_Pol_65.jpg
+Predicted as :0
+Image 10: selected_withPollution_3\rot_pos_15_Pol_192.jpg
+Predicted as :1
+Image 11: selected_withPollution_3\rot_pos_15_Pol_42.jpg
+Predicted as :0
+Image 12: selected_withoutPollution_3\NoPol_130.jpg
+Predicted as :1
+Image 13: selected_withoutPollution_3\NoPol_150.jpg
+Predicted as :1
+Image 14: selected_withoutPollution_3\NoPol_170.jpg
+Predicted as :1
+Image 15: selected_withoutPollution_3\NoPol_173.jpg
+Predicted as :1
+Image 16: selected_withoutPollution_3\NoPol_177.jpg
+Predicted as :1
+Image 17: selected_withoutPollution_3\NoPol_198.jpg
+Predicted as :1
+Image 18: selected_withoutPollution_3\NoPol_209.jpg
+Predicted as :1
+Image 19: selected_withoutPollution_3\NoPol_236.jpg
+Predicted as :1
+Image 20: selected_withoutPollution_3\NoPol_24.jpg
+Predicted as :1
+Image 21: selected_withoutPollution_3\NoPol_241.jpg
+Predicted as :1
+Image 22: selected_withoutPollution_3\NoPol_257.jpg
+Predicted as :0
+Image 23: selected_withoutPollution_3\NoPol_281.jpg
+Predicted as :1
+Image 24: selected_withoutPollution_3\NoPol_284.jpg
+Predicted as :1
+Image 25: selected_withoutPollution_3\NoPol_291.jpg
+Predicted as :0
+Image 26: selected_withoutPollution_3\NoPol_NT_349.jpg
+Predicted as :0
+Image 27: selected_withoutPollution_3\blur_NoPol_153.jpg
+Predicted as :1
+Image 28: selected_withoutPollution_3\blur_NoPol_18.jpg
+Predicted as :1
+Image 29: selected_withoutPollution_3\blur_NoPol_276.jpg
+Predicted as :1
+Image 30: selected_withoutPollution_3\blur_NoPol_74.jpg
+Predicted as :1
+Image 31: selected_withoutPollution_3\flip_NoPol_100.jpg
+Predicted as :1
+Image 32: selected_withoutPollution_3\flip_NoPol_110.jpg
+Predicted as :1
+Image 33: selected_withoutPollution_3\flip_NoPol_152.jpg
+Predicted as :1
+Image 34: selected_withoutPollution_3\flip_NoPol_178.jpg
+Predicted as :1
+Image 35: selected_withoutPollution_3\flip_NoPol_189.jpg
+Predicted as :1
+Image 36: selected_withoutPollution_3\flip_NoPol_232.jpg
+Predicted as :1
+Image 37: selected_withoutPollution_3\flip_NoPol_238.jpg
+Predicted as :1
+Image 38: selected_withoutPollution_3\flip_NoPol_26.jpg
+Predicted as :1
+Image 39: selected_withoutPollution_3\flip_NoPol_262.jpg
+Predicted as :1
+Image 40: selected_withoutPollution_3\flip_NoPol_279.jpg
+Predicted as :1
+Image 41: selected_withoutPollution_3\flip_NoPol_290.jpg
+Predicted as :1
+Image 42: selected_withoutPollution_3\flip_NoPol_48.jpg
+Predicted as :1
+Image 43: selected_withoutPollution_3\flip_NoPol_61.jpg
+Predicted as :1
+Image 44: selected_withoutPollution_3\flip_NoPol_81.jpg
+Predicted as :1
+Image 45: selected_withoutPollution_3\flip_NoPol_94.jpg
+Predicted as :1
+Image 46: selected_withoutPollution_3\rot_neg_15_NoPol_140.jpg
+Predicted as :1
+Image 47: selected_withoutPollution_3\rot_neg_15_NoPol_204.jpg
+Predicted as :1
+Image 48: selected_withoutPollution_3\rot_neg_15_NoPol_251.jpg
+Predicted as :0
+Image 49: selected_withoutPollution_3\rot_neg_15_NoPol_257.jpg
+Predicted as :1
+Image 50: selected_withoutPollution_3\rot_neg_15_NoPol_270.jpg
+Predicted as :0
+Image 51: selected_withoutPollution_3\rot_neg_15_NoPol_282.jpg
+Predicted as :0
+Image 52: selected_withoutPollution_3\rot_neg_15_NoPol_290.jpg
+Predicted as :0
+Image 53: selected_withoutPollution_3\rot_neg_15_NoPol_63.jpg
+Predicted as :1
+Image 54: selected_withoutPollution_3\rot_neg_15_NoPol_97.jpg
+Predicted as :1
+Image 55: selected_withoutPollution_3\rot_neg_15_NoPol_NT_342.jpg
+Predicted as :0
+Image 56: selected_withoutPollution_3\rot_pos_15_NoPol_133.jpg
+Predicted as :1
+Image 57: selected_withoutPollution_3\rot_pos_15_NoPol_150.jpg
+Predicted as :1
+Image 58: selected_withoutPollution_3\rot_pos_15_NoPol_248.jpg
+Predicted as :1
+Image 59: selected_withoutPollution_3\rot_pos_15_NoPol_257.jpg
+Predicted as :1
+Image 60: selected_withoutPollution_3\rot_pos_15_NoPol_268.jpg
+Predicted as :1
+Image 61: selected_withoutPollution_3\rot_pos_15_NoPol_282.jpg
+Predicted as :1
+Image 62: selected_withoutPollution_3\rot_pos_15_NoPol_289.jpg
+Predicted as :1
+Image 63: selected_withoutPollution_3\rot_pos_15_NoPol_6.jpg
+Predicted as :1
+Image 64: selected_withoutPollution_3\rot_pos_15_NoPol_61.jpg
+Predicted as :1
+Image 65: selected_withoutPollution_3\rot_pos_15_NoPol_77.jpg
+Predicted as :1
+Image 66: selected_withoutPollution_3\rot_pos_15_NoPol_85.jpg
+Predicted as :1
+Image 67: selected_withoutPollution_3\rot_pos_15_NoPol_87.jpg
+Predicted as :1
+Image 68: selected_withoutPollution_3\rot_pos_15_NoPol_89.jpg
+Predicted as :1
+Image 69: selected_withoutPollution_3\rot_pos_15_NoPol_NT_321.jpg
+Predicted as :1
+
+Training VGG19...
+Found 627 images belonging to 2 classes.
+Found 627 images belonging to 2 classes.
+Found 69 images belonging to 2 classes.
+Epoch 1/5
+20/20 [==============================] - 528s 26s/step - loss: 0.1956 - accuracy: 0.9266 - val_loss: 0.1356 - val_accuracy: 0.8986
+Epoch 2/5
+20/20 [==============================] - 362s 17s/step - loss: 0.1510 - accuracy: 0.9426 - val_loss: 0.0507 - val_accuracy: 0.9855
+Epoch 3/5
+20/20 [==============================] - 148s 7s/step - loss: 0.1055 - accuracy: 0.9569 - val_loss: 0.0803 - val_accuracy: 0.9565
+Epoch 4/5
+20/20 [==============================] - 140s 7s/step - loss: 0.1169 - accuracy: 0.9506 - val_loss: 0.0673 - val_accuracy: 0.9710
+Epoch 5/5
+20/20 [==============================] - 228s 11s/step - loss: 0.0469 - accuracy: 0.9841 - val_loss: 0.0692 - val_accuracy: 0.9710
+Loss for VGG19 [0.195613831281662, 0.15102040767669678, 0.10548119992017746, 0.11693727225065231, 0.046851225197315216]
+Validation Loss for VGG19 [0.1355617791414261, 0.050726961344480515, 0.08034709095954895, 0.06729331612586975, 0.06920571625232697]
+Accuracy for VGG19 [0.9266347885131836, 0.9425837397575378, 0.9569377899169922, 0.9505581855773926, 0.9840510487556458]
+Validation Accuracy for VGG19 [0.8985507488250732, 0.9855072498321533, 0.95652174949646, 0.9710144996643066, 0.9710144996643066]
+WARNING:tensorflow:5 out of the last 13 calls to <function Model.make_predict_function.<locals>.predict_function at 0x000001CCAAD6E0D0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+3/3 [==============================] - 9s 2s/step
+[[7.37775981e-01 2.62224048e-01]
+ [6.14377670e-04 9.99385595e-01]
+ [9.98276591e-01 1.72342907e-03]
+ [3.54838267e-06 9.99996424e-01]
+ [4.71750498e-01 5.28249562e-01]
+ [8.39912295e-01 1.60087690e-01]
+ [1.00339787e-06 9.99999046e-01]
+ [2.28268374e-03 9.97717381e-01]
+ [2.42086928e-04 9.99757946e-01]
+ [1.08094572e-03 9.98919129e-01]
+ [8.46318571e-10 1.00000000e+00]
+ [3.94442878e-09 1.00000000e+00]
+ [6.81440579e-04 9.99318600e-01]
+ [5.59939504e-01 4.40060496e-01]
+ [2.10176859e-05 9.99979019e-01]
+ [1.36482606e-06 9.99998689e-01]
+ [7.18701543e-09 1.00000000e+00]
+ [3.69128678e-03 9.96308744e-01]
+ [4.19887183e-05 9.99958038e-01]
+ [2.58150365e-04 9.99741852e-01]
+ [1.82923209e-02 9.81707692e-01]
+ [3.30584699e-05 9.99966979e-01]
+ [2.48434866e-04 9.99751508e-01]
+ [1.64926692e-04 9.99835014e-01]
+ [1.57287150e-06 9.99998450e-01]
+ [1.80186477e-10 1.00000000e+00]
+ [1.12293042e-01 8.87706935e-01]
+ [2.43880600e-03 9.97561216e-01]
+ [2.69268439e-05 9.99973059e-01]
+ [3.91868800e-02 9.60813165e-01]
+ [2.47442089e-02 9.75255787e-01]
+ [9.99658585e-01 3.41419509e-04]
+ [2.27734912e-02 9.77226496e-01]
+ [1.52380051e-06 9.99998450e-01]
+ [8.08651848e-08 9.99999881e-01]
+ [2.92012501e-05 9.99970794e-01]
+ [1.34170548e-07 9.99999881e-01]
+ [8.78991961e-01 1.21007994e-01]
+ [1.55941772e-04 9.99844074e-01]
+ [9.99998212e-01 1.80677443e-06]
+ [1.97144402e-07 9.99999762e-01]
+ [9.93471616e-08 9.99999881e-01]
+ [8.40000780e-08 9.99999881e-01]
+ [1.48732204e-03 9.98512685e-01]
+ [8.73328567e-01 1.26671419e-01]
+ [3.77799617e-04 9.99622226e-01]
+ [8.21399095e-04 9.99178588e-01]
+ [6.03675144e-03 9.93963182e-01]
+ [9.25436318e-01 7.45637119e-02]
+ [7.96788946e-09 1.00000000e+00]
+ [4.72102784e-08 1.00000000e+00]
+ [2.93370204e-06 9.99997020e-01]
+ [1.61154268e-04 9.99838829e-01]
+ [6.92280359e-04 9.99307752e-01]
+ [3.72520153e-04 9.99627471e-01]
+ [3.19700703e-05 9.99968052e-01]
+ [1.14577368e-03 9.98854280e-01]
+ [9.40102398e-01 5.98975569e-02]
+ [5.18423563e-04 9.99481618e-01]
+ [9.95098650e-01 4.90130158e-03]
+ [1.17254960e-04 9.99882698e-01]
+ [1.48427803e-02 9.85157251e-01]
+ [4.84717066e-09 1.00000000e+00]
+ [3.48759841e-06 9.99996543e-01]
+ [1.20793581e-01 8.79206419e-01]
+ [4.76477370e-02 9.52352226e-01]
+ [2.44597481e-06 9.99997497e-01]
+ [1.54293812e-05 9.99984622e-01]
+ [7.91619936e-10 1.00000000e+00]]
+[0 1 0 1 1 0 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1
+ 0 1 0 1 1 1 1 0 1 1 1 0 1 1 1 1 1 1 1 1 0 1 0 1 1 1 1 1 1 1 1 1]
+Image 1: selected_withPollution_3\Pol_106.jpg
+Predicted as :0
+Image 2: selected_withPollution_3\Pol_141.jpg
+Predicted as :1
+Image 3: selected_withPollution_3\Pol_147.jpg
+Predicted as :0
+Image 4: selected_withPollution_3\Pol_80.jpg
+Predicted as :1
+Image 5: selected_withPollution_3\Pol_81.jpg
+Predicted as :1
+Image 6: selected_withPollution_3\blur_Pol_115.jpg
+Predicted as :0
+Image 7: selected_withPollution_3\flip_Pol_199.jpg
+Predicted as :1
+Image 8: selected_withPollution_3\flip_Pol_27.jpg
+Predicted as :1
+Image 9: selected_withPollution_3\flip_Pol_65.jpg
+Predicted as :1
+Image 10: selected_withPollution_3\rot_pos_15_Pol_192.jpg
+Predicted as :1
+Image 11: selected_withPollution_3\rot_pos_15_Pol_42.jpg
+Predicted as :1
+Image 12: selected_withoutPollution_3\NoPol_130.jpg
+Predicted as :1
+Image 13: selected_withoutPollution_3\NoPol_150.jpg
+Predicted as :1
+Image 14: selected_withoutPollution_3\NoPol_170.jpg
+Predicted as :0
+Image 15: selected_withoutPollution_3\NoPol_173.jpg
+Predicted as :1
+Image 16: selected_withoutPollution_3\NoPol_177.jpg
+Predicted as :1
+Image 17: selected_withoutPollution_3\NoPol_198.jpg
+Predicted as :1
+Image 18: selected_withoutPollution_3\NoPol_209.jpg
+Predicted as :1
+Image 19: selected_withoutPollution_3\NoPol_236.jpg
+Predicted as :1
+Image 20: selected_withoutPollution_3\NoPol_24.jpg
+Predicted as :1
+Image 21: selected_withoutPollution_3\NoPol_241.jpg
+Predicted as :1
+Image 22: selected_withoutPollution_3\NoPol_257.jpg
+Predicted as :1
+Image 23: selected_withoutPollution_3\NoPol_281.jpg
+Predicted as :1
+Image 24: selected_withoutPollution_3\NoPol_284.jpg
+Predicted as :1
+Image 25: selected_withoutPollution_3\NoPol_291.jpg
+Predicted as :1
+Image 26: selected_withoutPollution_3\NoPol_NT_349.jpg
+Predicted as :1
+Image 27: selected_withoutPollution_3\blur_NoPol_153.jpg
+Predicted as :1
+Image 28: selected_withoutPollution_3\blur_NoPol_18.jpg
+Predicted as :1
+Image 29: selected_withoutPollution_3\blur_NoPol_276.jpg
+Predicted as :1
+Image 30: selected_withoutPollution_3\blur_NoPol_74.jpg
+Predicted as :1
+Image 31: selected_withoutPollution_3\flip_NoPol_100.jpg
+Predicted as :1
+Image 32: selected_withoutPollution_3\flip_NoPol_110.jpg
+Predicted as :0
+Image 33: selected_withoutPollution_3\flip_NoPol_152.jpg
+Predicted as :1
+Image 34: selected_withoutPollution_3\flip_NoPol_178.jpg
+Predicted as :1
+Image 35: selected_withoutPollution_3\flip_NoPol_189.jpg
+Predicted as :1
+Image 36: selected_withoutPollution_3\flip_NoPol_232.jpg
+Predicted as :1
+Image 37: selected_withoutPollution_3\flip_NoPol_238.jpg
+Predicted as :1
+Image 38: selected_withoutPollution_3\flip_NoPol_26.jpg
+Predicted as :0
+Image 39: selected_withoutPollution_3\flip_NoPol_262.jpg
+Predicted as :1
+Image 40: selected_withoutPollution_3\flip_NoPol_279.jpg
+Predicted as :0
+Image 41: selected_withoutPollution_3\flip_NoPol_290.jpg
+Predicted as :1
+Image 42: selected_withoutPollution_3\flip_NoPol_48.jpg
+Predicted as :1
+Image 43: selected_withoutPollution_3\flip_NoPol_61.jpg
+Predicted as :1
+Image 44: selected_withoutPollution_3\flip_NoPol_81.jpg
+Predicted as :1
+Image 45: selected_withoutPollution_3\flip_NoPol_94.jpg
+Predicted as :0
+Image 46: selected_withoutPollution_3\rot_neg_15_NoPol_140.jpg
+Predicted as :1
+Image 47: selected_withoutPollution_3\rot_neg_15_NoPol_204.jpg
+Predicted as :1
+Image 48: selected_withoutPollution_3\rot_neg_15_NoPol_251.jpg
+Predicted as :1
+Image 49: selected_withoutPollution_3\rot_neg_15_NoPol_257.jpg
+Predicted as :0
+Image 50: selected_withoutPollution_3\rot_neg_15_NoPol_270.jpg
+Predicted as :1
+Image 51: selected_withoutPollution_3\rot_neg_15_NoPol_282.jpg
+Predicted as :1
+Image 52: selected_withoutPollution_3\rot_neg_15_NoPol_290.jpg
+Predicted as :1
+Image 53: selected_withoutPollution_3\rot_neg_15_NoPol_63.jpg
+Predicted as :1
+Image 54: selected_withoutPollution_3\rot_neg_15_NoPol_97.jpg
+Predicted as :1
+Image 55: selected_withoutPollution_3\rot_neg_15_NoPol_NT_342.jpg
+Predicted as :1
+Image 56: selected_withoutPollution_3\rot_pos_15_NoPol_133.jpg
+Predicted as :1
+Image 57: selected_withoutPollution_3\rot_pos_15_NoPol_150.jpg
+Predicted as :1
+Image 58: selected_withoutPollution_3\rot_pos_15_NoPol_248.jpg
+Predicted as :0
+Image 59: selected_withoutPollution_3\rot_pos_15_NoPol_257.jpg
+Predicted as :1
+Image 60: selected_withoutPollution_3\rot_pos_15_NoPol_268.jpg
+Predicted as :0
+Image 61: selected_withoutPollution_3\rot_pos_15_NoPol_282.jpg
+Predicted as :1
+Image 62: selected_withoutPollution_3\rot_pos_15_NoPol_289.jpg
+Predicted as :1
+Image 63: selected_withoutPollution_3\rot_pos_15_NoPol_6.jpg
+Predicted as :1
+Image 64: selected_withoutPollution_3\rot_pos_15_NoPol_61.jpg
+Predicted as :1
+Image 65: selected_withoutPollution_3\rot_pos_15_NoPol_77.jpg
+Predicted as :1
+Image 66: selected_withoutPollution_3\rot_pos_15_NoPol_85.jpg
+Predicted as :1
+Image 67: selected_withoutPollution_3\rot_pos_15_NoPol_87.jpg
+Predicted as :1
+Image 68: selected_withoutPollution_3\rot_pos_15_NoPol_89.jpg
+Predicted as :1
+Image 69: selected_withoutPollution_3\rot_pos_15_NoPol_NT_321.jpg
+Predicted as :1
+
+Training Xception...
+Found 627 images belonging to 2 classes.
+Found 627 images belonging to 2 classes.
+Found 69 images belonging to 2 classes.
+Epoch 1/5
+20/20 [==============================] - 29s 1s/step - loss: 0.3833 - accuracy: 0.9665 - val_loss: 0.2089 - val_accuracy: 0.9710
+Epoch 2/5
+20/20 [==============================] - 20s 1s/step - loss: 0.1891 - accuracy: 0.9761 - val_loss: 0.5004 - val_accuracy: 0.9565
+Epoch 3/5
+20/20 [==============================] - 20s 1s/step - loss: 0.1147 - accuracy: 0.9825 - val_loss: 0.1082 - val_accuracy: 0.9565
+Epoch 4/5
+20/20 [==============================] - 20s 1s/step - loss: 0.0315 - accuracy: 0.9872 - val_loss: 0.1347 - val_accuracy: 0.9420
+Epoch 5/5
+20/20 [==============================] - 20s 1s/step - loss: 0.1116 - accuracy: 0.9793 - val_loss: 0.6377 - val_accuracy: 0.9420
+Loss for Xception [0.3832724094390869, 0.18913404643535614, 0.11474895477294922, 0.03152713552117348, 0.1116129532456398]
+Validation Loss for Xception [0.2088608741760254, 0.5003630518913269, 0.10816052556037903, 0.13465547561645508, 0.6377239227294922]
+Accuracy for Xception [0.9665071964263916, 0.9760765433311462, 0.9824561476707458, 0.9872408509254456, 0.979266345500946]
+Validation Accuracy for Xception [0.9710144996643066, 0.95652174949646, 0.95652174949646, 0.9420289993286133, 0.9420289993286133]
+3/3 [==============================] - 3s 560ms/step
+[[1.2600745e-30 1.0000000e+00]
+ [4.4572937e-29 1.0000000e+00]
+ [3.2509087e-18 1.0000000e+00]
+ [2.4894795e-18 1.0000000e+00]
+ [1.0000000e+00 1.8281527e-11]
+ [2.4224516e-32 1.0000000e+00]
+ [0.0000000e+00 1.0000000e+00]
+ [4.3046418e-15 1.0000000e+00]
+ [2.5369288e-06 9.9999750e-01]
+ [4.0684945e-18 1.0000000e+00]
+ [6.4475792e-15 1.0000000e+00]
+ [7.0737553e-28 1.0000000e+00]
+ [2.8096358e-22 1.0000000e+00]
+ [1.0988277e-27 1.0000000e+00]
+ [1.1332249e-25 1.0000000e+00]
+ [6.3303153e-27 1.0000000e+00]
+ [6.6777951e-24 1.0000000e+00]
+ [1.5823534e-20 1.0000000e+00]
+ [2.2374847e-13 1.0000000e+00]
+ [1.0000000e+00 2.1789588e-22]
+ [3.7862582e-24 1.0000000e+00]
+ [1.8571767e-14 1.0000000e+00]
+ [4.9464120e-32 1.0000000e+00]
+ [1.6753410e-10 1.0000000e+00]
+ [4.3220603e-01 5.6779397e-01]
+ [2.6758260e-20 1.0000000e+00]
+ [2.4280471e-06 9.9999762e-01]
+ [0.0000000e+00 1.0000000e+00]
+ [6.1514645e-27 1.0000000e+00]
+ [1.8027826e-25 1.0000000e+00]
+ [1.1753598e-17 1.0000000e+00]
+ [1.8876654e-17 1.0000000e+00]
+ [8.0569209e-25 1.0000000e+00]
+ [4.3971443e-26 1.0000000e+00]
+ [8.0810314e-15 1.0000000e+00]
+ [0.0000000e+00 1.0000000e+00]
+ [1.9298789e-19 1.0000000e+00]
+ [2.6773377e-27 1.0000000e+00]
+ [1.0000000e+00 1.5000039e-31]
+ [3.1883905e-21 1.0000000e+00]
+ [9.4147805e-19 1.0000000e+00]
+ [4.9237638e-17 1.0000000e+00]
+ [3.8422389e-28 1.0000000e+00]
+ [3.1947052e-31 1.0000000e+00]
+ [1.0000000e+00 9.2703532e-16]
+ [1.0000000e+00 1.3886981e-20]
+ [7.0011407e-01 2.9988590e-01]
+ [2.3733946e-14 1.0000000e+00]
+ [9.9327947e-29 1.0000000e+00]
+ [0.0000000e+00 1.0000000e+00]
+ [1.0781957e-26 1.0000000e+00]
+ [7.8479504e-24 1.0000000e+00]
+ [2.1554928e-04 9.9978441e-01]
+ [0.0000000e+00 1.0000000e+00]
+ [4.9471460e-10 1.0000000e+00]
+ [5.7743676e-24 1.0000000e+00]
+ [1.1932002e-24 1.0000000e+00]
+ [0.0000000e+00 1.0000000e+00]
+ [3.0931258e-28 1.0000000e+00]
+ [1.5964396e-33 1.0000000e+00]
+ [9.9050891e-01 9.4911000e-03]
+ [2.6580316e-04 9.9973422e-01]
+ [2.2567409e-33 1.0000000e+00]
+ [3.7502496e-32 1.0000000e+00]
+ [0.0000000e+00 1.0000000e+00]
+ [3.4051453e-32 1.0000000e+00]
+ [4.4904483e-24 1.0000000e+00]
+ [0.0000000e+00 1.0000000e+00]
+ [2.0396212e-24 1.0000000e+00]]
+[1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ 1 0 1 1 1 1 1 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1]
+Image 1: selected_withPollution_3\Pol_106.jpg
+Predicted as :1
+Image 2: selected_withPollution_3\Pol_141.jpg
+Predicted as :1
+Image 3: selected_withPollution_3\Pol_147.jpg
+Predicted as :1
+Image 4: selected_withPollution_3\Pol_80.jpg
+Predicted as :1
+Image 5: selected_withPollution_3\Pol_81.jpg
+Predicted as :0
+Image 6: selected_withPollution_3\blur_Pol_115.jpg
+Predicted as :1
+Image 7: selected_withPollution_3\flip_Pol_199.jpg
+Predicted as :1
+Image 8: selected_withPollution_3\flip_Pol_27.jpg
+Predicted as :1
+Image 9: selected_withPollution_3\flip_Pol_65.jpg
+Predicted as :1
+Image 10: selected_withPollution_3\rot_pos_15_Pol_192.jpg
+Predicted as :1
+Image 11: selected_withPollution_3\rot_pos_15_Pol_42.jpg
+Predicted as :1
+Image 12: selected_withoutPollution_3\NoPol_130.jpg
+Predicted as :1
+Image 13: selected_withoutPollution_3\NoPol_150.jpg
+Predicted as :1
+Image 14: selected_withoutPollution_3\NoPol_170.jpg
+Predicted as :1
+Image 15: selected_withoutPollution_3\NoPol_173.jpg
+Predicted as :1
+Image 16: selected_withoutPollution_3\NoPol_177.jpg
+Predicted as :1
+Image 17: selected_withoutPollution_3\NoPol_198.jpg
+Predicted as :1
+Image 18: selected_withoutPollution_3\NoPol_209.jpg
+Predicted as :1
+Image 19: selected_withoutPollution_3\NoPol_236.jpg
+Predicted as :1
+Image 20: selected_withoutPollution_3\NoPol_24.jpg
+Predicted as :0
+Image 21: selected_withoutPollution_3\NoPol_241.jpg
+Predicted as :1
+Image 22: selected_withoutPollution_3\NoPol_257.jpg
+Predicted as :1
+Image 23: selected_withoutPollution_3\NoPol_281.jpg
+Predicted as :1
+Image 24: selected_withoutPollution_3\NoPol_284.jpg
+Predicted as :1
+Image 25: selected_withoutPollution_3\NoPol_291.jpg
+Predicted as :1
+Image 26: selected_withoutPollution_3\NoPol_NT_349.jpg
+Predicted as :1
+Image 27: selected_withoutPollution_3\blur_NoPol_153.jpg
+Predicted as :1
+Image 28: selected_withoutPollution_3\blur_NoPol_18.jpg
+Predicted as :1
+Image 29: selected_withoutPollution_3\blur_NoPol_276.jpg
+Predicted as :1
+Image 30: selected_withoutPollution_3\blur_NoPol_74.jpg
+Predicted as :1
+Image 31: selected_withoutPollution_3\flip_NoPol_100.jpg
+Predicted as :1
+Image 32: selected_withoutPollution_3\flip_NoPol_110.jpg
+Predicted as :1
+Image 33: selected_withoutPollution_3\flip_NoPol_152.jpg
+Predicted as :1
+Image 34: selected_withoutPollution_3\flip_NoPol_178.jpg
+Predicted as :1
+Image 35: selected_withoutPollution_3\flip_NoPol_189.jpg
+Predicted as :1
+Image 36: selected_withoutPollution_3\flip_NoPol_232.jpg
+Predicted as :1
+Image 37: selected_withoutPollution_3\flip_NoPol_238.jpg
+Predicted as :1
+Image 38: selected_withoutPollution_3\flip_NoPol_26.jpg
+Predicted as :1
+Image 39: selected_withoutPollution_3\flip_NoPol_262.jpg
+Predicted as :0
+Image 40: selected_withoutPollution_3\flip_NoPol_279.jpg
+Predicted as :1
+Image 41: selected_withoutPollution_3\flip_NoPol_290.jpg
+Predicted as :1
+Image 42: selected_withoutPollution_3\flip_NoPol_48.jpg
+Predicted as :1
+Image 43: selected_withoutPollution_3\flip_NoPol_61.jpg
+Predicted as :1
+Image 44: selected_withoutPollution_3\flip_NoPol_81.jpg
+Predicted as :1
+Image 45: selected_withoutPollution_3\flip_NoPol_94.jpg
+Predicted as :0
+Image 46: selected_withoutPollution_3\rot_neg_15_NoPol_140.jpg
+Predicted as :0
+Image 47: selected_withoutPollution_3\rot_neg_15_NoPol_204.jpg
+Predicted as :0
+Image 48: selected_withoutPollution_3\rot_neg_15_NoPol_251.jpg
+Predicted as :1
+Image 49: selected_withoutPollution_3\rot_neg_15_NoPol_257.jpg
+Predicted as :1
+Image 50: selected_withoutPollution_3\rot_neg_15_NoPol_270.jpg
+Predicted as :1
+Image 51: selected_withoutPollution_3\rot_neg_15_NoPol_282.jpg
+Predicted as :1
+Image 52: selected_withoutPollution_3\rot_neg_15_NoPol_290.jpg
+Predicted as :1
+Image 53: selected_withoutPollution_3\rot_neg_15_NoPol_63.jpg
+Predicted as :1
+Image 54: selected_withoutPollution_3\rot_neg_15_NoPol_97.jpg
+Predicted as :1
+Image 55: selected_withoutPollution_3\rot_neg_15_NoPol_NT_342.jpg
+Predicted as :1
+Image 56: selected_withoutPollution_3\rot_pos_15_NoPol_133.jpg
+Predicted as :1
+Image 57: selected_withoutPollution_3\rot_pos_15_NoPol_150.jpg
+Predicted as :1
+Image 58: selected_withoutPollution_3\rot_pos_15_NoPol_248.jpg
+Predicted as :1
+Image 59: selected_withoutPollution_3\rot_pos_15_NoPol_257.jpg
+Predicted as :1
+Image 60: selected_withoutPollution_3\rot_pos_15_NoPol_268.jpg
+Predicted as :1
+Image 61: selected_withoutPollution_3\rot_pos_15_NoPol_282.jpg
+Predicted as :0
+Image 62: selected_withoutPollution_3\rot_pos_15_NoPol_289.jpg
+Predicted as :1
+Image 63: selected_withoutPollution_3\rot_pos_15_NoPol_6.jpg
+Predicted as :1
+Image 64: selected_withoutPollution_3\rot_pos_15_NoPol_61.jpg
+Predicted as :1
+Image 65: selected_withoutPollution_3\rot_pos_15_NoPol_77.jpg
+Predicted as :1
+Image 66: selected_withoutPollution_3\rot_pos_15_NoPol_85.jpg
+Predicted as :1
+Image 67: selected_withoutPollution_3\rot_pos_15_NoPol_87.jpg
+Predicted as :1
+Image 68: selected_withoutPollution_3\rot_pos_15_NoPol_89.jpg
+Predicted as :1
+Image 69: selected_withoutPollution_3\rot_pos_15_NoPol_NT_321.jpg
+Predicted as :1
+
+Process finished with exit code 0
